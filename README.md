@@ -82,7 +82,7 @@ The program runs directly in the terminal using Python 3.
 
 if you want to run the program as an executable script using `./Project_Script.py`, give the file execute permission:
 
-    chmod +x cProject_Script.py
+    chmod +x Project_Script.py
 
 ## How to Run
 
